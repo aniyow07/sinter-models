@@ -1,0 +1,12 @@
+Mel-Band RoFormer vocal model by Kimberley Jensen
+https://huggingface.co/KimberleyJSN/melbandroformer
+
+Its licence as published on that page on 28 December 2026 (revision
+ac9b0614ab3cd7f77219e18ba494dfd93956c348, of 22 April 2026). The page's whole README is:
+
+    ---
+    license: mit
+    ---
+
+Before 22 April 2026 (revision f45f9e3d8570) the same page said "license: gpl-3.0". Sinter uses
+the model under the MIT licence. Its file has not changed since 6 August 2024.
